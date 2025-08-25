@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: Norse-Bold;
+    src: url("assets/Norse-Bold.otf") format("opentype");
+}
+
+h1 {
+    font-family: Norse-Bold;
+}
+
+.main {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    flex-direction: row;
+}
+
+.left-col {
+    background-image: url('assets/background-image.jpg');
+    background-size: cover;
+    width: 35vw;
+}
+
+.right-col {
+    width: 65vw;
+}
