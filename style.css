@@ -11,6 +11,8 @@
 
 h1 {
     font-family: Norse-Bold;
+    color: white;
+    font-size: 6em;
 }
 
 .main {
@@ -23,9 +25,24 @@ h1 {
 .left-col {
     background-image: url('assets/background-image.jpg');
     background-size: cover;
-    width: 35vw;
+    width: 30vw;
+    display: flex;
+    align-items: center;
 }
 
 .right-col {
-    width: 65vw;
+    width: 70vw;
+}
+
+.background-dark {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1em;
+}
+
+.odin-logo {
+    height: 8em;
 }
