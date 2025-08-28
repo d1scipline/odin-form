@@ -41,6 +41,7 @@ h1 {
 
 .right-col {
     width: 70vw;
+    height: 100vh;
 }
 
 .background-dark {
@@ -56,4 +57,138 @@ h1 {
 
 .odin-logo {
     height: 8em;
+}
+
+.right-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 3.5em;
+    background-color: rgb(245, 245, 245);
+}
+
+.upper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 3em;
+}
+
+.middle {
+    background-color: white;
+    flex: 1;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    padding: 1.5em;
+    padding-left: 3em;
+}
+
+.lower {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-left: 3em;
+}
+
+.cta-par {
+    font-size: 1.5em;
+    width: 35vw;
+}
+
+.par-1 {
+    margin-bottom: 1em;
+    font-weight: bold;
+}
+
+.par-2 {
+    font-weight: bolder;
+}
+
+h2 {
+    font-weight: 800;
+    margin-bottom: 1em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    font-size: 0.9em;
+}
+
+.names, .email-phone, .passwords {
+    display: flex;
+    gap: 5em;
+}
+
+.first-name, .last-name, .email, .phone, .password, .password-conf {
+    display: flex;
+    flex-direction: column;
+}
+
+
+input {
+    font-size: medium;
+    appearance: none;
+    font: inherit;
+    padding: 5px 5px;
+    border: none;
+    border: solid;
+    border-color: #E5E7EB;
+    border-radius: 4px;
+    border-width: 1px;
+}
+
+input:focus {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    outline: none;
+    border-color: blue;
+}
+
+label {
+    color: rgb(92, 92, 92);
+    font-weight: 600;
+    letter-spacing: 1.25px;
+    font-size: x-small;
+}
+
+button {
+    font: inherit;
+    color: white;
+    background-color: #596D48;
+    border: none;
+    padding: 12px 30px;
+    font-weight: 800;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background-color: #404e34;
+    cursor: pointer;
+}
+
+button:focus {
+    box-shadow: none;
+}
+
+.register {
+    margin-top: 3vh;
+}
+
+a {
+    color: #596D48;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    cursor: pointer;
+    color: #404e34;
+}
+
+input[type="password"]:invalid {
+    border-color: rgb(255, 60, 0);
 }
